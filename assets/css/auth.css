@@ -1,0 +1,35 @@
+.auth-page {
+    min-height: calc(100vh - 180px);
+    display: grid;
+    place-items: center;
+    padding: 24px 0;
+}
+
+.auth-card {
+    width: min(460px, 100%);
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 32px;
+}
+
+.auth-card.register-card {
+    width: min(560px, 100%);
+}
+
+.auth-card .logo {
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.auth-card h1 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.auth-lead {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 20px;
+}

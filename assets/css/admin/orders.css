@@ -1,0 +1,9 @@
+.admin-orders {
+    overflow-x: auto;
+}
+
+@media (max-width: 700px) {
+    .admin-orders table {
+        min-width: 720px;
+    }
+}

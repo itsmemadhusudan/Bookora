@@ -1,0 +1,9 @@
+.settings-form {
+    max-width: 480px;
+}
+
+@media (max-width: 700px) {
+    .settings-form {
+        max-width: 100%;
+    }
+}

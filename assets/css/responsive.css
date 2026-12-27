@@ -1,0 +1,128 @@
+@media (max-width: 1200px) {
+    .book-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 992px) {
+    .header-inner {
+        grid-template-columns: auto auto 1fr auto;
+    }
+
+    .nav-toggle,
+    .search-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header-search {
+        display: none;
+        grid-column: 1 / -1;
+    }
+
+    .header-search.open {
+        display: flex;
+    }
+
+    .header-actions .label-text {
+        display: none;
+    }
+
+    .category-nav {
+        display: none;
+    }
+
+    .category-nav.open {
+        display: block;
+    }
+
+    .book-grid,
+    .category-grid,
+    .seller-grid,
+    .footer-grid,
+    .hero,
+    .shop-layout,
+    .detail-layout,
+    .checkout-layout,
+    .cart-layout,
+    .profile-grid,
+    .chart-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero,
+    .shop-layout,
+    .detail-layout,
+    .checkout-layout,
+    .cart-layout,
+    .profile-grid,
+    .chart-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-body {
+        display: block;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .sidebar.open {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 30px; }
+    h2 { font-size: 24px; }
+
+    .hero {
+        padding: 28px 20px;
+    }
+
+    .book-grid,
+    .category-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .listing-toolbar,
+    .newsletter form,
+    .hero-actions,
+    .announce-inner {
+        display: block;
+    }
+
+    .newsletter input,
+    .newsletter button,
+    .hero-actions .btn {
+        width: 100%;
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        width: min(1320px, calc(100% - 20px));
+    }
+
+    .book-grid,
+    .category-grid,
+    .seller-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-row {
+        grid-template-columns: 64px 1fr;
+    }
+
+    .meta-list {
+        grid-template-columns: 1fr;
+    }
+}

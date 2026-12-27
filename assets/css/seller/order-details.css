@@ -1,0 +1,10 @@
+.status-form {
+    margin-top: 16px;
+    max-width: 320px;
+}
+
+@media (max-width: 700px) {
+    .status-form {
+        max-width: 100%;
+    }
+}

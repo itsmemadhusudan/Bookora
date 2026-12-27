@@ -1,0 +1,9 @@
+.buyer-note {
+    margin-bottom: 16px;
+}
+
+@media (max-width: 700px) {
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+}

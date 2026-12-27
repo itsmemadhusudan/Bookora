@@ -1,0 +1,9 @@
+.category-head {
+    margin-bottom: 18px;
+}
+
+@media (max-width: 700px) {
+    .book-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}

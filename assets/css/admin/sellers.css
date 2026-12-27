@@ -1,0 +1,12 @@
+.filter-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 700px) {
+    .filter-row a {
+        width: 100%;
+    }
+}

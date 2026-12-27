@@ -1,0 +1,8 @@
+.hero p {
+    max-width: 540px;
+}
+
+.sell-banner .btn,
+.newsletter .btn {
+    margin-top: 8px;
+}

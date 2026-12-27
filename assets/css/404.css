@@ -1,0 +1,10 @@
+.not-found {
+    text-align: center;
+    padding: 60px 16px;
+}
+
+@media (max-width: 600px) {
+    .not-found {
+        padding: 36px 12px;
+    }
+}

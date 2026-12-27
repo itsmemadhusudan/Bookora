@@ -1,0 +1,23 @@
+.swatch-grid,
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.swatch {
+    border-radius: 12px;
+    padding: 18px 12px;
+    border: 1px solid var(--border);
+    color: #fff;
+}
+
+.guide-block {
+    margin-bottom: 28px;
+}
+
+@media (max-width: 700px) {
+    .swatch-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}

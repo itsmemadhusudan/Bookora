@@ -1,0 +1,11 @@
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+@media (max-width: 800px) {
+    .profile-grid {
+        display: block;
+    }
+}

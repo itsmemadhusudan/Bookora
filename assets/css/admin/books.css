@@ -1,0 +1,9 @@
+.admin-books {
+    overflow-x: auto;
+}
+
+@media (max-width: 700px) {
+    .admin-books table {
+        min-width: 700px;
+    }
+}

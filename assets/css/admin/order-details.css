@@ -1,0 +1,9 @@
+.cod-form {
+    margin-top: 16px;
+}
+
+@media (max-width: 700px) {
+    .cod-form {
+        width: 100%;
+    }
+}

@@ -1,0 +1,11 @@
+.book-admin-table img {
+    width: 48px;
+    height: 64px;
+    object-fit: cover;
+}
+
+@media (max-width: 700px) {
+    .book-admin-table {
+        overflow-x: auto;
+    }
+}

@@ -1,0 +1,10 @@
+.earn-total {
+    font-size: 1.8rem;
+    color: var(--forest);
+}
+
+@media (max-width: 700px) {
+    .earn-total {
+        font-size: 1.4rem;
+    }
+}

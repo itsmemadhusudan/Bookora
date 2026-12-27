@@ -1,0 +1,5 @@
+uploads/books/*
+uploads/profile-images/*
+!uploads/books/.gitkeep
+!uploads/profile-images/.gitkeep
+database/create-admin.php

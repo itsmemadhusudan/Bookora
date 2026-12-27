@@ -1,0 +1,11 @@
+.address-list {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 700px) {
+    .address-list {
+        gap: 8px;
+    }
+}

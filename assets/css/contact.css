@@ -1,0 +1,10 @@
+.contact-card {
+    max-width: 640px;
+    padding: 24px;
+}
+
+@media (max-width: 600px) {
+    .contact-card {
+        padding: 16px;
+    }
+}

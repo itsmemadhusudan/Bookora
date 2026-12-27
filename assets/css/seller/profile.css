@@ -1,0 +1,9 @@
+.profile-form {
+    max-width: 640px;
+}
+
+@media (max-width: 700px) {
+    .profile-form {
+        max-width: 100%;
+    }
+}

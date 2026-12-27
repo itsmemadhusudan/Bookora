@@ -1,0 +1,93 @@
+.dashboard-body {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    min-height: 100vh;
+    background: var(--bg);
+}
+
+.sidebar {
+    background: var(--navy);
+    color: #fff;
+    padding: 24px 16px;
+}
+
+.sidebar .logo,
+.sidebar a,
+.sidebar .sidebar-role {
+    color: #fff;
+}
+
+.sidebar .logo span {
+    color: #9fd4bb;
+}
+
+.sidebar-role {
+    color: #c5d0e0;
+    margin: 6px 0 18px;
+    font-size: 13px;
+}
+
+.sidebar nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 4px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.dashboard-content {
+    padding: 24px;
+}
+
+.dashboard-content .panel,
+.dashboard-content .chart-card {
+    margin-bottom: 16px;
+}
+
+.dashboard-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 12px;
+}
+
+.dashboard-toggle,
+button.dashboard-toggle {
+    display: none;
+}
+
+.book-admin-table img,
+.admin-books img {
+    width: 42px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.toolbar-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.toolbar-row input,
+.toolbar-row select {
+    max-width: 240px;
+}
+
+@media (max-width: 992px) {
+    .dashboard-toggle,
+    button.dashboard-toggle {
+        display: inline-flex;
+    }
+}
